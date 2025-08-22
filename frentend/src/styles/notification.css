@@ -1,0 +1,15 @@
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  border-radius: 6px;
+  color: white;
+  z-index: 9999;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.notification.success { background: green; }
+.notification.error   { background: red; }
+.notification.info    { background: blue; }
+.notification.warning { background: orange; }
